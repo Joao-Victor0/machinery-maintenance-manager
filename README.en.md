@@ -26,7 +26,7 @@ Below is an actual output produced by the multi-agent pipeline for telemetry rea
 ![Vibration Spectrum — Reading #2](results/spectrum_reading_2.png)
 
 ### Issued Work Order (`Maintenance Coordinator`)
-* 📄 **[View Full Work Order (OS_DIAG-002-802CE2_leitura_2.pdf)](results/OS_DIAG-002-802CE2_leitura_2.pdf)** — Technical report detailing the ISO/SKF normative assessment, vibration severity, and recommended maintenance action plan.
+* 📄 **[View Full Work Order (OS_DIAG-002-802CE2_leitura_2.pdf)](results/OS_DIAG-002-802CE2_leitura_2.pdf)** *(generated in Portuguese)* - Technical report detailing the ISO/SKF normative assessment, vibration severity, and recommended maintenance action plan.
 
 ## Database and Hybrid Persistence
 
@@ -88,3 +88,4 @@ Manages industrial assets, vibration reading lifecycles, and end-to-end auditabi
 
 * Developed as an applied engineering project on Multi-Agent Systems and Industrial Predictive Maintenance.
 * Generative AI tools (Google Gemini) were used as a pair-programming assistant for architectural structuring, debugging, and technical documentation.
+* The system prompts, relational database schema, and generated Work Order PDFs are natively structured in Brazilian Portuguese.
