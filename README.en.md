@@ -39,7 +39,7 @@ Manages industrial assets, vibration reading lifecycles, and end-to-end auditabi
 * **Telemetry Readings (`leitura`):** Indexes raw vibration file paths (`.mat`), sampling rates (`48 kHz`), and tracks processing states via `status_processamento` (`PENDENTE` $\rightarrow$ `PROCESSADO`).
 * **Maintenance History & Diagnoses:** Logs prior interventions and persists technical opinions (`codigo_diagnostico`) linked to each reading.
 
-* [View Entity-Relationship Diagram — ERD (PDF)](docs/diagrama_der.pdf)
+![View Entity-Relationship Diagram — ERD (png)](docs/diagrama_der.png)
 
 ### 2. Vibration Signals (CWRU Dataset)
 * Real accelerometer recordings (`48 kHz`) sourced from the public [Case Western Reserve University (CWRU) Bearing Data Center](https://engineering.case.edu/bearingdatacenter), covering healthy baseline operation as well as seeded faults on the inner race (`IR`), outer race (`OR`), and rolling element (`B`).
