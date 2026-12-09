@@ -1,3 +1,5 @@
+[![English](https://img.shields.io/badge/lang-English-blue.svg)](README.en.md)
+
 # Sistema Multiagente de Manutenção Preditiva em Máquinas Rotativas
 
 Sistema de diagnóstico preditivo de falhas em rolamentos industriais baseado em orquestração multiagente (**Agno**), processamento digital de sinais (**FFT**), aprendizado de máquina (**Random Forest**) e **Agentic RAG** fundamentado nas normas **ISO 20816-3:2022**, **ISO 15243:2017** e **SKF Vibration Diagnostic Guide (CM5003)**.
