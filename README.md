@@ -1,4 +1,4 @@
-[![English](https://img.shields.io/badge/lang-English-blue.svg)](README.en.md)
+🇺🇸 [Read in English](README.en.md)
 
 # Sistema Multiagente de Manutenção Preditiva em Máquinas Rotativas
 
