@@ -1,0 +1,13 @@
+agno==3.3.1
+google-genai==3.7.0
+chromadb==1.5.9
+scikit-learn==1.9.1
+streamlit==1.68.0
+fpdf2
+joblib
+numpy
+scipy
+pandas
+matplotlib
+python-dotenv
+pydantic

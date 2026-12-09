@@ -1,0 +1,32 @@
+# Ambiente virtual e cache Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Credenciais e variáveis de ambiente (PROTEGE SUA API KEY)
+.env
+.env.local
+!.env.example
+
+# Banco vetorial local (recriado automaticamente via data/knowledge/)
+data/chromadb/
+
+# Arquivos temporários de lock/WAL do SQLite (caso o DBeaver esteja aberto)
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Artefatos gerados durante a execução dos agentes
+data/reports/*.pdf
+data/spectra/*.png
+
+# Mantém a estrutura das pastas vazias no Git
+!data/reports/.gitkeep
+!data/spectra/.gitkeep
+
+# Sistema operacional e IDE
+.DS_Store
+Thumbs.db
+.vscode/
