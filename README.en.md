@@ -12,11 +12,11 @@ The workflow is orchestrated by a hierarchical team (`Team` in `coordinate` mode
 2. **Signal Analyst (`Agent`):** Executes the deterministic vibration signal processing pipeline (`SQLite` + `.mat`), computes the Fast Fourier Transform (FFT) and time-domain indicators (RMS, kurtosis, crest factor), exports the frequency spectrum plot (`.png`), and runs statistical fault inference via a `RandomForestClassifier`.
 3. **Diagnostic Engineer (`Agent` + `Agentic RAG`):** Queries bearing geometric fault frequencies (`BPFO`, `BPFI`, `BSF`, `FTF`) and maintenance logs from `SQLite`, performs semantic retrieval over the vector knowledge base (`ChromaDB`) containing ISO/SKF standards, and persists the technical diagnosis back to the relational database.
 
-### 1. System Architecture (C4 Model)
-* [View C4 Architecture Diagram (PDF)](docs/diagrama_c4.pdf)
+### System Architecture (C4 Model)
+![View C4 Architecture Diagram (png)](docs/diagrama_c4.png)
 
-### 2. Execution Flow (UML Sequence Diagram)
-* [View UML Sequence Diagram (PDF)](docs/diagrama_sequencia.pdf)
+### Execution Flow (UML Sequence Diagram)
+![View UML Sequence Diagram (png)](docs/diagrama_sequencia.png)
 
 ## Sample Generated Output (Reading #2)
 

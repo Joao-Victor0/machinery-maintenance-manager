@@ -12,11 +12,11 @@ O fluxo é orquestrado por um time hierárquico (`Team` no modo `coordinate`) co
 2. **Signal Analyst (`Agent`):** Executa o pipeline determinístico de extração do sinal vibracional (`SQLite` + `.mat`), cálculo de FFT, indicadores temporais (RMS, curtose, fator de crista), geração do espectro em `.png` e inferência estatística com `RandomForestClassifier`.
 3. **Diagnostic Engineer (`Agent` + `Agentic RAG`):** Consulta os parâmetros geométricos do rolamento (`BPFO`, `BPFI`, `BSF`, `FTF`) e histórico no `SQLite`, realiza busca semântica na base vetorial (`ChromaDB`) contendo as normas ISO/SKF e registra o diagnóstico técnico no banco relacional.
 
-### Diagrama de Sequência UML
-![Diagrama de Sequência](docs/diagrama_sequencia.png)
-
 ### Arquitetura C4
 ![Diagrama C4](docs/diagrama_c4.png)
+
+### Diagrama de Sequência UML
+![Diagrama de Sequência](docs/diagrama_sequencia.png)
 
 ## Exemplo de Saída Gerada (Leitura #2)
 
