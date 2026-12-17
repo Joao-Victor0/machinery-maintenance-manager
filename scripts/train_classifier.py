@@ -1,7 +1,7 @@
 import sqlite3
-from pathlib import Path
 import joblib
 import numpy as np
+from pathlib import Path
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import classification_report
 from sklearn.model_selection import train_test_split
